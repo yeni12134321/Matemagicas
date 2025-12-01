@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>❄️ Montaña de las Restas - Niveles</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="montana.css">
+</head>
+<body>
+    <div id="nivel-container">
+        <h1>❄️ Montaña de las Restas ❄️</h1>
+        <p id="descripcion">Resuelve las restas para ayudar a los animalitos a subir la montaña 🐧🏔️</p>
+
+        <div id="vidas">❤️❤️❤️</div>
+
+        <div id="ilustracion">
+            <img id="imagen-nivel" src="" alt="Animalitos en la nieve" width="200">
+        </div>
+
+        <p id="pregunta"></p>
+
+        <form id="formulario-nivel">
+            <input type="number" id="respuesta" required>
+            <input type="submit" value="Responder">
+        </form>
+
+        <p>
+            <button onclick="window.location.href='index.html'">🏠 Volver al inicio</button>
+        </p>
+
+        <p id="mensaje"></p>
+
+        <div id="niveles" style="display:none;">
+            <!-- Fase 1 -->
+            <div class="pregunta-item" data-respuesta="6" data-imagen="pinguinos.gif" hidden>
+🐧 Tenía 9 pingüinos:
+🐧🐧🐧🐧🐧
+🐧🐧🐧🐧
+
+➖ 3 bajaron 🎣:
+🐧🐧🐧
+
+¿Cuántos quedan arriba? 🏔️
+            </div>
+
+            <div class="pregunta-item" data-respuesta="6" data-imagen="osito.gif" hidden>
+🐻 Tenía 8 copos ❄️:
+❄️❄️❄️❄️
+❄️❄️❄️❄️
+
+➖ 2 ❄️❄️
+
+¿Cuántos le quedan? ⛄
+            </div>
+
+            <div class="pregunta-item" data-respuesta="3" data-imagen="zorro.gif" hidden>
+🦊 Tenía 10 guantes 🧤:
+🧤🧤🧤🧤🧤
+🧤🧤🧤🧤🧤
+
+➖ 7 🧤🧤🧤🧤🧤🧤🧤
+
+¿Cuántos conserva? 🦊
+            </div>
+
+            <div class="pregunta-item" data-respuesta="7" data-imagen="liebre.gif" hidden>
+🐰 Tenía 12 zanahorias 🥕:
+🥕🥕🥕🥕🥕
+🥕🥕🥕🥕🥕
+🥕🥕
+
+➖ 5 🥕🥕🥕🥕🥕
+
+¿Cuántas tiene ahora? 🐰
+            </div>
+
+            <div class="pregunta-item" data-respuesta="6" data-imagen="buho.gif" hidden>
+🦉 Guardó 15 plumas 🪶:
+🪶🪶🪶🪶🪶
+🪶🪶🪶🪶🪶
+🪶🪶🪶🪶🪶
+
+➖ 9 🪶🪶🪶
+🪶🪶🪶
+🪶🪶🪶
+
+¿Cuántas le quedan? 🌙
+            </div>
+
+            <!-- Fase 2 -->
+            <div class="pregunta-item fase2" data-respuesta="15" data-imagen="lobo.gif" hidden>
+🐺  Tenía 38 regalos 🎁:
+🎁🎁🎁🎁🎁🎁🎁🎁🎁🎁
+🎁🎁🎁🎁🎁🎁🎁🎁🎁🎁
+🎁🎁🎁🎁🎁🎁🎁🎁
+
+➖ 23 entregó 🎁🎁🎁🎁🎁🎁🎁🎁🎁🎁🎁🎁🎁🎁🎁🎁🎁🎁🎁🎁🎁🎁🎁
+
+¿Cuántos le quedan? 🐺 
+            </div>
+
+            <div class="pregunta-item fase2" data-respuesta="27" data-imagen="osoito.gif" hidden>
+🐻‍❄️ Tenía 52 bloques de hielo ❄️:
+❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️
+❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️
+❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️
+❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️
+❄️❄️❄️❄️❄️❄️
+
+➖ 25 retiró ❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️
+
+¿Cuántos quedan en la montaña? 🏔️
+            </div>
+
+            <div class="pregunta-item fase2" data-respuesta="18" data-imagen="pinguinos.gif" hidden>
+🐧 Tenía 40 pescados 🐟:
+🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟
+🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟
+🐟🐟🐟🐟🐟🐟🐟🐟
+
+➖ 22 consumieron 🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟🐟
+
+¿Cuántos le quedan? 🐧
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="montana.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>🏝️ Isla de las Divisiones - Niveles</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="isla.css">
+</head>
+
+<body>
+    <div id="nivel-container">
+        <h1>🏝️ Isla de las Divisiones 🐚</h1>
+        <p id="descripcion">Ayuda a los animalitos marinos a repartir sus tesoros por la isla 🐢🐠</p>
+
+        <div id="vidas">❤️❤️❤️</div>
+
+        <div id="ilustracion">
+            <img id="imagen-nivel" src="" alt="Animalitos marinos" width="200">
+        </div>
+
+        <p id="pregunta"></p>
+
+        <form id="formulario-nivel">
+            <input type="number" id="respuesta" required>
+            <input type="submit" value="Responder">
+        </form>
+
+        <div id="botones"></div>
+ <p>
+            <button onclick="window.location.href='index.html'">🏠 Volver al inicio</button>
+        </p>
+        <p id="mensaje"></p>
+    </div>
+
+    <!-- PREGUNTAS DIVIDIDAS EN FASES -->
+    <div id="niveles" style="display:none;">
+        <!-- Fase 1: Divisiones básicas -->
+        <div class="nivel" data-respuesta="4" data-imagen="tortuga.gif">
+            🐢 La tortuga tiene 12 conchas 🐚:<br>
+            🐢1: 🐚🐚🐚🐚<br>
+            🐢2: 🐚🐚🐚🐚<br>
+            🐢3: 🐚🐚🐚🐚<br>
+            ¿Cuántas conchas toca a cada amigo? 🏝️
+        </div>
+
+        <div class="nivel" data-respuesta="5" data-imagen="peces.gif">
+            🐠 Hay 10 peces 🐟:<br>
+            🐟1: 🐟🐟🐟🐟🐟<br>
+            🐟2: 🐟🐟🐟🐟🐟<br>
+            ¿Cuántos peces hay en cada grupo? 🌊
+        </div>
+
+        <div class="nivel" data-respuesta="3" data-imagen="sirenita.gif">
+            🧜‍♀️ La sirenita guarda 15 perlas 💎:<br>
+            🧰1: 💎💎💎<br>
+            🧰2: 💎💎💎<br>
+            🧰3: 💎💎💎<br>
+            🧰4: 💎💎💎<br>
+            🧰5: 💎💎💎<br>
+            ¿Cuántas perlas hay en cada cofre?
+        </div>
+
+        <div class="nivel" data-respuesta="3" data-imagen="cangrejo.gif">
+            🦀 El cangrejo encuentra 18 monedas 🪙:<br>
+            🏝️1: 🪙🪙🪙<br>
+            🏝️2: 🪙🪙🪙<br>
+            🏝️3: 🪙🪙🪙<br>
+            🏝️4: 🪙🪙🪙<br>
+            🏝️5: 🪙🪙🪙<br>
+            🏝️6: 🪙🪙🪙<br>
+            ¿Cuántas monedas hay en cada montón?
+        </div>
+
+        <div class="nivel" data-respuesta="5" data-imagen="delfines.gif">
+            🐬 Los delfines tienen 20 estrellas ⭐:<br>
+            🐬1: ⭐⭐⭐⭐⭐<br>
+            🐬2: ⭐⭐⭐⭐⭐<br>
+            🐬3: ⭐⭐⭐⭐⭐<br>
+            🐬4: ⭐⭐⭐⭐⭐<br>
+            ¿Cuántas estrellas toca a cada grupo?
+        </div>
+
+        <!-- Fase 2: Divisiones más difíciles -->
+        <div class="nivel fase2" data-respuesta="7" data-imagen="ballena.gif">
+            🐳 La ballena tiene 84 burbujas ✨:<br>
+            🌊1: ✨✨✨✨✨✨✨<br>
+            🌊2: ✨✨✨✨✨✨✨<br>
+            🌊3: ✨✨✨✨✨✨✨<br>
+            🌊4: ✨✨✨✨✨✨✨<br>
+            🌊5: ✨✨✨✨✨✨✨<br>
+            🌊6: ✨✨✨✨✨✨✨<br>
+            🌊7: ✨✨✨✨✨✨✨<br>
+            🌊8: ✨✨✨✨✨✨✨<br>
+            🌊9: ✨✨✨✨✨✨✨<br>
+            🌊10: ✨✨✨✨✨✨✨<br>
+            🌊11: ✨✨✨✨✨✨✨<br>
+            🌊12: ✨✨✨✨<br>
+            ¿Cuántas burbujas hay por fila?
+        </div>
+
+        <div class="nivel fase2" data-respuesta="6" data-imagen="pulpo.gif">
+            🐙 El pulpo encontró 96 perlas 💎:<br>
+            🧰1: 💎💎💎💎💎💎<br>
+            🧰2: 💎💎💎💎💎💎<br>
+            🧰3: 💎💎💎💎💎💎<br>
+            🧰4: 💎💎💎💎💎💎<br>
+            🧰5: 💎💎💎💎💎💎<br>
+            🧰6: 💎💎💎💎💎💎<br>
+            🧰7: 💎💎💎💎💎💎<br>
+            🧰8: 💎💎💎💎💎💎<br>
+            🧰9: 💎💎💎💎💎💎<br>
+            🧰10: 💎💎💎💎💎💎<br>
+            🧰11: 💎💎💎💎💎💎<br>
+            🧰12: 💎💎💎💎💎💎<br>
+            🧰13: 💎💎💎💎💎💎<br>
+            🧰14: 💎💎💎💎💎💎<br>
+            🧰15: 💎💎💎💎💎💎<br>
+            🧰16: 💎💎<br>
+            ¿Cuántas perlas hay en cada cofre?
+        </div>
+
+        <div class="nivel fase2" data-respuesta="8" data-imagen="delfines2.gif">
+            🐬 Los delfines recolectaron 72 estrellas ⭐:<br>
+            🐬1: ⭐⭐⭐⭐⭐⭐⭐⭐<br>
+            🐬2: ⭐⭐⭐⭐⭐⭐⭐⭐<br>
+            🐬3: ⭐⭐⭐⭐⭐⭐⭐⭐<br>
+            🐬4: ⭐⭐⭐⭐⭐⭐⭐⭐<br>
+            🐬5: ⭐⭐⭐⭐⭐⭐⭐⭐<br>
+            🐬6: ⭐⭐⭐⭐⭐⭐⭐⭐<br>
+            🐬7: ⭐⭐⭐⭐⭐⭐⭐⭐<br>
+            🐬8: ⭐⭐⭐⭐⭐⭐⭐⭐<br>
+            🐬9: ⭐⭐⭐⭐⭐⭐⭐⭐<br>
+            ¿Cuántas estrellas hay por grupo?
+        </div>
+    </div>
+
+    <script src="isla.js"></script>
+</body>
+</html>
+

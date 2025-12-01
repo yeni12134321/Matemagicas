@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>🌳 Bosque de las Sumas - Niveles</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="bosque.css">
+</head>
+<body>
+    <div id="nivel-container">
+        <h1>🌳 Bosque de las Sumas</h1>
+
+        <div id="vidas">❤️❤️❤️</div>
+
+        <div id="ilustracion">
+            <img id="imagen-nivel" src="ardillas.gif" alt="imagen del nivel" width="200">
+        </div>
+
+        <p id="pregunta"></p>
+
+        <form id="formulario-nivel">
+            <input type="number" id="respuesta" required>
+            <input type="submit" value="Enviar">
+        </form>
+
+        <p>
+            <button onclick="window.location.href='index.html'">🏠 Volver al inicio</button>
+        </p>
+
+        <p id="mensaje"></p>
+
+        
+        <div class="pregunta-item" data-respuesta="11" data-imagen="ardillas.gif" hidden>
+🐿️ encuentran: 
+⬜🌰🌰⬜
+⬜🌰🌰⬜
+⬜🌰🌰⬜
+6
++
+5
+⬜🌰🌰⬜
+⬜🌰🌰⬜
+⬜🌰⬜
+¿Cuántas tienen en total?
+        </div>
+
+        <div class="pregunta-item" data-respuesta="7" data-imagen="buho.gif" hidden>
+🦉 encuentra:
+⬜🍂🍂⬜
+⬜🍂🍂⬜
+4
++
+3
+⬜🍂🍂⬜
+⬜🍂⬜
+¿Cuántas hojas tiene ahora?
+        </div>
+
+        <div class="pregunta-item" data-respuesta="8" data-imagen="conejito.gif" hidden>
+🐰 tiene:
+⬜🥕🥕⬜
+⬜🥕🥕⬜
+⬜🥕🥕⬜
+6
++
+2
+⬜🥕🥕⬜
+¿Cuántas zanahorias tiene?
+        </div>
+
+        <div class="pregunta-item" data-respuesta="9" data-imagen="zorro.gif" hidden>
+🦊 hallan:
+⬜🍇🍇⬜
+⬜🍇🍇⬜
+⬜🍇🍇⬜
+⬜🍇⬜
+7
++
+2
+⬜🍇🍇⬜
+¿Cuántas moras tienen?
+        </div>
+
+        <div class="pregunta-item" data-respuesta="9" data-imagen="oso.gif" hidden>
+🐻 el osito guarda:
+⬜🍯🍯⬜
+⬜🍯🍯⬜
+⬜🍯⬜
+5
++
+4
+⬜🍯🍯⬜
+⬜🍯🍯⬜
+¿Cuántos frascos tiene ahora?
+        </div>
+
+        <!-- PREGUNTAS FASE 2 -->
+        <div class="pregunta-item fase2" data-respuesta="20" data-imagen="elefante.jpg" hidden>
+🐘 tiene:
+⬜🍎🍎⬜
+⬜🍎🍎⬜
+⬜🍎🍎⬜
+⬜🍎🍎⬜
+⬜🍎🍎⬜
+⬜🍎🍎⬜
+⬜🍎🍎⬜
+14
++
+6
+⬜🍎🍎⬜
+⬜🍎🍎⬜
+⬜🍎🍎⬜
+¿Cuántas tiene ahora?
+        </div>
+
+        <div class="pregunta-item fase2" data-respuesta="20" data-imagen="panda.jpg" hidden>
+🐼 tiene:
+⬜🎋🎋⬜
+⬜🎋🎋⬜
+⬜🎋🎋⬜
+⬜🎋🎋⬜
+⬜🎋🎋⬜
+⬜🎋🎋⬜
+⬜🎋⬜
+13
++
+7
+⬜🎋🎋⬜
+⬜🎋🎋⬜
+⬜🎋🎋⬜
+⬜🎋⬜
+¿Cuántos tienen juntos?
+        </div>
+
+        <div class="pregunta-item fase2" data-respuesta="16" data-imagen="jirafa.jpg" hidden>
+🦒 come:
+⬜🍃🍃⬜
+⬜🍃🍃⬜
+⬜🍃🍃⬜
+⬜🍃🍃⬜
+8
++
+8
+⬜🍃🍃⬜
+⬜🍃🍃⬜
+⬜🍃🍃⬜
+⬜🍃🍃⬜
+¿Cuántas hojas comió?
+        </div>
+
+        <div class="pregunta-item fase2" data-respuesta="24" data-imagen="tigre.jpg" hidden>
+🐯 guarda:
+⬜💎💎⬜
+⬜💎💎⬜
+⬜💎💎⬜
+⬜💎💎⬜
+⬜💎💎⬜
+⬜💎💎⬜
+⬜💎💎⬜
+14
++
+8
+⬜💎💎⬜
+⬜💎💎⬜
+⬜💎💎⬜
+⬜💎💎⬜
+¿Cuántas tiene?
+        </div>
+
+        <div class="pregunta-item fase2" data-respuesta="20" data-imagen="loro.jpg" hidden>
+🦜 tiene:
+⬜🌻🌻⬜
+⬜🌻🌻⬜
+⬜🌻🌻⬜
+⬜🌻🌻⬜
+⬜🌻🌻⬜
+⬜🌻🌻⬜
+⬜🌻🌻⬜
+⬜🌻⬜
+15
++
+5
+⬜🌻🌻⬜
+⬜🌻🌻⬜
+⬜🌻🌻⬜
+⬜🌻⬜
+¿Cuántas tiene en total?
+        </div>
+
+    </div>
+
+    <script src="bosque.js"></script>
+</body>
+</html>

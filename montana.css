@@ -1,0 +1,88 @@
+body {
+    text-align: center;
+    font-family: 'Press Start 2P', cursive;
+    background-image: url('montana.gif');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0;
+    color: #000;
+}
+
+#nivel-container {
+    background-color: rgba(255, 255, 255, 0.85);
+    display: inline-block;
+    padding: 25px;
+    margin-top: 40px;
+    border-radius: 15px;
+    border: 3px solid #00b4d8;
+    box-shadow: 0px 0px 15px #00b4d8;
+    text-align: center;
+}
+
+h1 {
+    color: #0077b6;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+#descripcion {
+    color: #03045e;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+#vidas {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+#pregunta {
+    color: #023e8a;
+    font-size: 20px;
+    margin: 15px;
+    line-height: 1.4;
+    white-space: pre-wrap;
+}
+
+#mensaje {
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+input[type="number"] {
+    font-family: 'Press Start 2P';
+    font-size: 12px;
+    padding: 6px;
+    text-align: center;
+    border: 2px solid #0077b6;
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.3);
+    width: 60px;
+}
+
+input[type="submit"], button {
+    font-family: 'Press Start 2P';
+    background-color: #00b4d8;
+    color: white;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 12px;
+    transition: transform 0.2s;
+}
+
+input[type="submit"]:hover, button:hover {
+    background-color: #0077b6;
+    transform: scale(1.05);
+}
+
+#ilustracion img {
+    margin: 10px 0;
+    border-radius: 8px;
+    width: 180px;
+    height: auto;
+}

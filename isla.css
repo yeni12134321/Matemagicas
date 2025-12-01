@@ -1,0 +1,85 @@
+body {
+    text-align: center;
+    font-family: 'Press Start 2P', cursive;
+    background-image: url('isla.gif');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0;
+    color: #000;
+}
+
+#nivel-container {
+    background-color: rgba(255, 255, 255, 0.85);
+    display: inline-block;
+    padding: 35px;
+    margin-top: 60px;
+    border-radius: 18px;
+    border: 4px solid #00c2a8;
+    box-shadow: 0px 0px 25px #00c2a8;
+}
+
+h1 {
+    color: #008b8b;
+    font-size: 24px;
+    text-shadow: 2px 2px #a0f0e0;
+    margin-bottom: 15px;
+}
+
+#descripcion {
+    color: #004f4f;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+#vidas {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+#pregunta {
+    color: #005b5b;
+    font-size: 22px;
+    margin: 20px;
+    line-height: 1.5;
+}
+
+#mensaje {
+    font-weight: bold;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+#ilustracion img {
+    margin: 10px 0;
+    border-radius: 10px;
+}
+
+input[type="number"] {
+    font-family: 'Press Start 2P';
+    font-size: 14px;
+    padding: 6px;
+    text-align: center;
+    border: 2px solid #00c2a8;
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.6);
+    width: 80px;
+}
+
+input[type="submit"], button {
+    font-family: 'Press Start 2P';
+    background-color: #00c2a8;
+    color: white;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 12px;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+input[type="submit"]:hover, button:hover {
+    background-color: #008b8b;
+    transform: scale(1.1);
+}

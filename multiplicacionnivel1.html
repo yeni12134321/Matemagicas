@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>🌋 Volcán de las Multiplicaciones - Niveles</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="volcan.css">
+</head>
+
+<body>
+    <div id="nivel-container">
+        <h1>🌋 Volcán de las Multiplicaciones 🌋</h1>
+        <p id="descripcion">Ayuda al dragón a cruzar el volcán resolviendo las multiplicaciones 🔥🐉</p>
+
+        <div id="vidas">❤️❤️❤️</div>
+
+        <div id="ilustracion">
+            <img id="imagen-nivel" src="rocas1.jpg" alt="Montones de rocas" width="200">
+        </div>
+
+        <p id="pregunta"></p>
+
+        <form id="formulario-nivel">
+            <input type="number" id="respuesta" required>
+            <input type="submit" value="Responder">
+        </form>
+
+        <p>
+            <button onclick="window.location.href='index.html'">🏠 Volver al inicio</button>
+        </p>
+
+        <p id="mensaje"></p>
+
+        <!-- ===========================
+             PREGUNTAS MULTIPLICACIÓN
+        ============================ -->
+
+        <!-- Nivel 1 -->
+        <div class="pregunta-item" data-respuesta="12" data-imagen="rocas1.jpg" hidden>
+            Tienes 3 montones de piedras 🪨, cada uno tiene 4 piedras:<br><br>
+            🪨1: 🪨🪨🪨🪨<br>
+            🪨2: 🪨🪨🪨🪨<br>
+            🪨3: 🪨🪨🪨🪨<br>
+        </div>
+
+        <div class="pregunta-item" data-respuesta="10" data-imagen="fuego.GIF" hidden>
+            Hay 5 dragones 🐉 y cada uno lanza 2 🔥:<br><br>
+            🐉1: 🔥🔥<br>
+            🐉2: 🔥🔥<br>
+            🐉3: 🔥🔥<br>
+            🐉4: 🔥🔥<br>
+            🐉5: 🔥🔥<br>
+        </div>
+
+        <div class="pregunta-item" data-respuesta="18" data-imagen="lava.gif" hidden>
+            El volcán lanza 6 columnas de lava 🌋, cada una con 3 rocas:<br><br>
+            🌋1: 🪨🪨🪨<br>
+            🌋2: 🪨🪨🪨<br>
+            🌋3: 🪨🪨🪨<br>
+            🌋4: 🪨🪨🪨<br>
+            🌋5: 🪨🪨🪨<br>
+            🌋6: 🪨🪨🪨<br>
+        </div>
+
+        <div class="pregunta-item" data-respuesta="35" data-imagen="gemas.jpg" hidden>
+            7 lagartos mágicos 🦎🪄 encuentran 5 gemas cada uno:<br><br>
+            🦎🪄1: 💎💎💎💎💎<br>
+            🦎🪄2: 💎💎💎💎💎<br>
+            🦎🪄3: 💎💎💎💎💎<br>
+            🦎🪄4: 💎💎💎💎💎<br>
+            🦎🪄5: 💎💎💎💎💎<br>
+            🦎🪄6: 💎💎💎💎💎<br>
+            🦎🪄7: 💎💎💎💎💎<br>
+        </div>
+
+        <div class="pregunta-item" data-respuesta="36" data-imagen="dragon.jpg" hidden>
+            🐉 recoge 9 montones con 4 piedras 🔮 cada uno:<br><br>
+            🔮1: 🔮🔮🔮🔮<br>
+            🔮2: 🔮🔮🔮🔮<br>
+            🔮3: 🔮🔮🔮🔮<br>
+            🔮4: 🔮🔮🔮🔮<br>
+            🔮5: 🔮🔮🔮🔮<br>
+            🔮6: 🔮🔮🔮🔮<br>
+            🔮7: 🔮🔮🔮🔮<br>
+            🔮8: 🔮🔮🔮🔮<br>
+            🔮9: 🔮🔮🔮🔮<br>
+        </div>
+
+        <!-- Nivel difícil -->
+        <div class="pregunta-item" data-respuesta="72" data-imagen="dragon.jpg" hidden>
+            El dragón 🐲 encuentra 12 montones con 6 rocas mágicas cada uno:<br><br>
+            🐲1: 🪨🪨🪨🪨🪨🪨<br>
+            🐲2: 🪨🪨🪨🪨🪨🪨<br>
+            🐲3: 🪨🪨🪨🪨🪨🪨<br>
+            🐲4: 🪨🪨🪨🪨🪨🪨<br>
+            🐲5: 🪨🪨🪨🪨🪨🪨<br>
+            🐲6: 🪨🪨🪨🪨🪨🪨<br>
+            🐲7: 🪨🪨🪨🪨🪨🪨<br>
+            🐲8: 🪨🪨🪨🪨🪨🪨<br>
+            🐲9: 🪨🪨🪨🪨🪨🪨<br>
+            🐲10: 🪨🪨🪨🪨🪨🪨<br>
+            🐲11: 🪨🪨🪨🪨🪨🪨<br>
+            🐲12: 🪨🪨🪨🪨🪨🪨<br>
+        </div>
+
+        <div class="pregunta-item" data-respuesta="105" data-imagen="lava.gif" hidden>
+            Hay 15 volcanes 🌋 y cada uno lanza 7 esferas de magma 🔥:<br><br>
+            🌋1: 🔥🔥🔥🔥🔥🔥🔥<br>
+            🌋2: 🔥🔥🔥🔥🔥🔥🔥<br>
+            🌋3: 🔥🔥🔥🔥🔥🔥🔥<br>
+            🌋4: 🔥🔥🔥🔥🔥🔥🔥<br>
+            🌋5: 🔥🔥🔥🔥🔥🔥🔥<br>
+            🌋6: 🔥🔥🔥🔥🔥🔥🔥<br>
+            🌋7: 🔥🔥🔥🔥🔥🔥🔥<br>
+            🌋8: 🔥🔥🔥🔥🔥🔥🔥<br>
+            🌋9: 🔥🔥🔥🔥🔥🔥🔥<br>
+            🌋10: 🔥🔥🔥🔥🔥🔥🔥<br>
+            🌋11: 🔥🔥🔥🔥🔥🔥🔥<br>
+            🌋12: 🔥🔥🔥🔥🔥🔥🔥<br>
+            🌋13: 🔥🔥🔥🔥🔥🔥🔥<br>
+            🌋14: 🔥🔥🔥🔥🔥🔥🔥<br>
+            🌋15: 🔥🔥🔥🔥🔥🔥🔥<br>
+        </div>
+
+        <div class="pregunta-item" data-respuesta="112" data-imagen="gemas.jpg" hidden>
+            Lagartos místicos 🦎✨ hacen 14 círculos de 8 gemas cada uno 💎:<br><br>
+            🦎1: 💎💎💎💎💎💎💎💎<br>
+            🦎2: 💎💎💎💎💎💎💎💎<br>
+            🦎3: 💎💎💎💎💎💎💎💎<br>
+            🦎4: 💎💎💎💎💎💎💎💎<br>
+            🦎5: 💎💎💎💎💎💎💎💎<br>
+            🦎6: 💎💎💎💎💎💎💎💎<br>
+            🦎7: 💎💎💎💎💎💎💎💎<br>
+            🦎8: 💎💎💎💎💎💎💎💎<br>
+            🦎9: 💎💎💎💎💎💎💎💎<br>
+            🦎10: 💎💎💎💎💎💎💎💎<br>
+            🦎11: 💎💎💎💎💎💎💎💎<br>
+            🦎12: 💎💎💎💎💎💎💎💎<br>
+            🦎13: 💎💎💎💎💎💎💎💎<br>
+            🦎14: 💎💎💎💎💎💎💎💎<br>
+        </div>
+
+    </div>
+
+    <script src="volcan.js"></script>
+</body>
+</html>
